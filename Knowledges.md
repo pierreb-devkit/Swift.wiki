@@ -28,7 +28,7 @@ This includes links to knowledge and information explaining the reason for the o
 Store Based like MVVM (= Angular repository)
 Framework ??? in reflexion
 
-## Dependencies 
+# Dependencies 
 
 ### Informations :
 - [pods-carthage-and-spm-swifts-package-management-dilemma](https://medium.com/@ntrupin/pods-carthage-and-spm-swifts-package-management-dilemma-7da4ec87a20c )
