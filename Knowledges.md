@@ -20,7 +20,7 @@ This includes links to knowledge and information explaining the reason for the o
 - [ReactorKit](https://github.com/ReactorKit/ReactorKit)
 - [katana-swift](https://github.com/BendingSpoons/katana-swift)
 - [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa)
-- [Render](https://github.com/alexdrone/Render
+- [Render](https://github.com/alexdrone/Render)
 - [ios-architecture](https://github.com/tailec/ios-architecture)
 - [fantastic-ios-architecture](https://github.com/onmyway133/fantastic-ios-architecture)
 
