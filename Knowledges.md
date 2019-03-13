@@ -1,7 +1,11 @@
 This includes links to knowledge and information explaining the reason for the operation and architecture of this repo. 
 
+* **Bold** : used
+* _Italic_ : not used
+
 # Swift Links
 
+- [libhunt](https://ios.libhunt.com/)
 - [awesome-swift](https://github.com/matteocrippa/awesome-swift)
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps)
 
@@ -11,20 +15,20 @@ This includes links to knowledge and information explaining the reason for the o
 - [reactive-programming](https://ios.libhunt.com/categories/1356-reactive-programming)
 
 ### List :
-- [SwiftRex](https://github.com/SwiftRex/SwiftRex)
-- [RxAutomaton](https://github.com/inamiy/RxAutomaton)
-- [ReSwift](https://github.com/ReSwift/ReSwift)
-- [ReRxSwift](https://github.com/svdo/ReRxSwift)
-- [RxState](https://github.com/RxSwiftCommunity/RxState)
-- [RxFeedback.swift](https://github.com/NoTests/RxFeedback.swift)
-- [ReactorKit](https://github.com/ReactorKit/ReactorKit)
-- [katana-swift](https://github.com/BendingSpoons/katana-swift)
-- [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa)
-- [Render](https://github.com/alexdrone/Render)
-- [ios-architecture](https://github.com/tailec/ios-architecture)
-- [fantastic-ios-architecture](https://github.com/onmyway133/fantastic-ios-architecture)
-- [XCoordinator](https://github.com/quickbirdstudios/XCoordinator)
-- [CleanArchitectureRxSwift](https://github.com/sergdort/CleanArchitectureRxSwift)
+- [SwiftRex](https://github.com/SwiftRex/SwiftRex) - Swift + Redux + RxSwift = SwiftRex
+- [RxAutomaton](https://github.com/inamiy/RxAutomaton) - RxSwift + State Machine, inspired by Redux and Elm
+- [ReSwift](https://github.com/ReSwift/ReSwift) - Unidirectional Data Flow in Swift - Inspired by Redux
+- [ReRxSwift](https://github.com/svdo/ReRxSwift) - ReRxSwift: RxSwift bindings for ReSwift
+- [RxState](https://github.com/RxSwiftCommunity/RxState) - Redux implementation in Swift using RxSwift
+- [RxFeedback.swift](https://github.com/NoTests/RxFeedback.swift) - The universal operator and architecture for RxSwift
+- [ReactorKit](https://github.com/ReactorKit/ReactorKit) - A framework for a reactive and unidirectional Swift application architecture
+- [katana-swift](https://github.com/BendingSpoons/katana-swift) - Swift Apps in a Swoosh! A modern framework for creating iOS apps, inspired by Redux. 
+- [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
+- [Render](https://github.com/alexdrone/Render) - Swift and UIKit a la React.
+- [ios-architecture](https://github.com/tailec/ios-architecture) - A collection of iOS architectures - MVC, MVVM, MVVM+RxSwift, VIPER, RIBs and many others
+- [fantastic-ios-architecture](https://github.com/onmyway133/fantastic-ios-architecture) - Better ways to structure iOS apps
+- [XCoordinator](https://github.com/quickbirdstudios/XCoordinator) - Powerful navigation library for iOS based on the coordinator pattern
+- [CleanArchitectureRxSwift](https://github.com/sergdort/CleanArchitectureRxSwift) - Example of Clean Architecture of iOS app using RxSwift
 
 ### Conclusion
 Store Based like MVVM (= Angular repository)
@@ -36,15 +40,30 @@ Framework ??? in reflexion
 - [pods-carthage-and-spm-swifts-package-management-dilemma](https://medium.com/@ntrupin/pods-carthage-and-spm-swifts-package-management-dilemma-7da4ec87a20c )
 - [apple-swift-package-manager-a-deep-dive](https://medium.com/xcblog/apple-swift-package-manager-a-deep-dive-ebe6909a5284)
 - [carthage-or-cocoapods-that-is-the-question](https://medium.com/xcblog/carthage-or-cocoapods-that-is-the-question-1074edaafbcb)
+
 ![](https://process.filestackapi.com/cache=expiry:max/khWXq2gTGSo2EWwW8mYQ)
 
 ### List :
-- SPM Swift Package manager
-- Carthage
-- Pods
+- _SPM Swift Package manager_
+- **Carthage**
+- _Pods_
 
 ### Conclusion
 Probably Carthage.
+
+## Tests
+
+### Informations :
+- WIP
+
+### List :
+- [Quick](https://github.com/Quick/Quick) - The Swift (and Objective-C) testing framework.
+- [Nimble](https://github.com/Quick/Nimble) - A Matcher Framework for Swift and Objective-C.
+- [RxBlocking](https://github.com/ReactiveX/RxSwift/tree/master/RxBlocking) - Set of blocking operators for easy unit testing.
+- [Stubber](https://github.com/devxoul/Stubber) - A minimal method stub for Swift.
+
+### Conclusion
+WIP
 
 ## CI & ..
 
@@ -54,14 +73,14 @@ Probably Carthage.
 - [build-distribution-automation-with-fastlane-and-travis-ci-ios](https://medium.com/practo-engineering/build-distribution-automation-with-fastlane-and-travis-ci-ios-f959dff2799f)
 
 ### List :
-- [Travis](https://travis-ci.org)
-- [Circle](https://circleci.com) 
-- [Fastlane](https://fastlane.tools) 
-- [Coveralls](https://coveralls.io) 
-- [CodeClimate](https://codeclimate.com/dashboard) 
-- [SwiftLint](https://github.com/realm/SwiftLint)
-- [slather](https://github.com/SlatherOrg/slather)
-- [Danger](https://danger.systems)
+- **[Travis](https://travis-ci.org)** - way to test and deploy your projects
+- _[Circle](https://circleci.com)_ - way to test and deploy your projects
+- **[Fastlane](https://fastlane.tools)** - App automation done right for iOS
+- **[Coveralls](https://coveralls.io)** - See coverage trends emerge
+- **[CodeClimate](https://codeclimate.com/dashboard)** - Get automated code coverage, complexity, duplication, security ...
+- **[SwiftLint](https://github.com/realm/SwiftLint)** - A tool to enforce Swift style and conventions
+- **[slather](https://github.com/SlatherOrg/slather)** - Generate test coverage reports for Xcode projects & hook it into CI 
+- _[Danger](https://danger.systems)_ - Danger runs after your CI, automating your team's conventions surrounding code review.
 
 ### Conclusion
 Travis, Codeclimate, Fastlane + Slather + Coveralls, SwiftLint the goal being to stay close to the functioning of repo node / angular
