@@ -20,12 +20,12 @@ This includes links to knowledge and information explaining the reason for the o
 - [ReSwift](https://github.com/ReSwift/ReSwift) - Unidirectional Data Flow in Swift - Inspired by Redux
 - [ReRxSwift](https://github.com/svdo/ReRxSwift) - ReRxSwift: RxSwift bindings for ReSwift
 - [RxState](https://github.com/RxSwiftCommunity/RxState) - Redux implementation in Swift using RxSwift
-- [RxFeedback.swift](https://github.com/NoTests/RxFeedback.swift) - The universal operator and architecture for RxSwift
-- [ReactorKit](https://github.com/ReactorKit/ReactorKit) - A framework for a reactive and unidirectional Swift application architecture
-- [katana-swift](https://github.com/BendingSpoons/katana-swift) - Swift Apps in a Swoosh! A modern framework for creating iOS apps, inspired by Redux. 
+- [RxFeedback.swift](https://github.com/NoTests/RxFeedback.swift) - operator and architecture for RxSwift
+- [ReactorKit](https://github.com/ReactorKit/ReactorKit) - framework for a reactive and unidirectional Swift architecture
+- [katana-swift](https://github.com/BendingSpoons/katana-swift) - A modern framework for creating iOS apps, inspired by Redux. 
 - [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - Streams of values over time
 - [Render](https://github.com/alexdrone/Render) - Swift and UIKit a la React.
-- [ios-architecture](https://github.com/tailec/ios-architecture) - A collection of iOS architectures - MVC, MVVM, MVVM+RxSwift, VIPER, RIBs and many others
+- [ios-architecture](https://github.com/tailec/ios-architecture) - iOS architectures - MVC, MVVM, MVVM+RxSwift, VIPER, RIBs
 - [fantastic-ios-architecture](https://github.com/onmyway133/fantastic-ios-architecture) - Better ways to structure iOS apps
 - [XCoordinator](https://github.com/quickbirdstudios/XCoordinator) - Powerful navigation library for iOS based on the coordinator pattern
 - [CleanArchitectureRxSwift](https://github.com/sergdort/CleanArchitectureRxSwift) - Example of Clean Architecture of iOS app using RxSwift
@@ -77,10 +77,10 @@ WIP
 - _[Circle](https://circleci.com)_ - way to test and deploy your projects
 - **[Fastlane](https://fastlane.tools)** - App automation done right for iOS
 - **[Coveralls](https://coveralls.io)** - See coverage trends emerge
-- **[CodeClimate](https://codeclimate.com/dashboard)** - Get automated code coverage, complexity, duplication, security ...
+- **[CodeClimate](https://codeclimate.com/dashboard)** - Get automated code coverage, complexity, duplication ..
 - **[SwiftLint](https://github.com/realm/SwiftLint)** - A tool to enforce Swift style and conventions
-- **[slather](https://github.com/SlatherOrg/slather)** - Generate test coverage reports for Xcode projects & hook it into CI 
-- _[Danger](https://danger.systems)_ - Danger runs after your CI, automating your team's conventions surrounding code review.
+- **[slather](https://github.com/SlatherOrg/slather)** - Generate test coverage reports for Xcode projects 
+- _[Danger](https://danger.systems)_ - runs after your CI, automating your team's conventions 
 
 ### Conclusion
 Travis, Codeclimate, Fastlane + Slather + Coveralls, SwiftLint the goal being to stay close to the functioning of repo node / angular
