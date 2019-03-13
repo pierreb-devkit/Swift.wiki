@@ -24,6 +24,7 @@ This includes links to knowledge and information explaining the reason for the o
 - [ios-architecture](https://github.com/tailec/ios-architecture)
 - [fantastic-ios-architecture](https://github.com/onmyway133/fantastic-ios-architecture)
 - [XCoordinator](https://github.com/quickbirdstudios/XCoordinator)
+- [CleanArchitectureRxSwift](https://github.com/sergdort/CleanArchitectureRxSwift)
 
 ### Conclusion
 Store Based like MVVM (= Angular repository)
